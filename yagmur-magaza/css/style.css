@@ -1,0 +1,435 @@
+/* Hocam burada tüm sayfada aynı görünüm olması için sıfırlama yaptım */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fff3e0;
+}
+
+/* Hocam burada menüyü daha modern göstermek için blur ve shadow kullandım */
+
+.y-ust-menu{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:linear-gradient(90deg,#ff8800,#ff6600);
+position:sticky;
+top:0;
+z-index:999;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+.y-ust-menu h2{
+color:white;
+font-size:32px;
+letter-spacing:2px;
+}
+
+.y-menu-alani a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+font-weight:bold;
+transition:0.3s;
+font-size:17px;
+}
+
+.y-menu-alani a:hover{
+color:#2b2b2b;
+}
+
+.y-menu-alani a{
+text-decoration:none;
+color:white;
+margin-left:20px;
+font-weight:bold;
+}
+
+/* Hocam burada büyük kapak alanı oluşturdum */
+
+.y-kapak-alani{
+position:relative;
+height:90vh;
+overflow:hidden;
+}
+
+/* Burada görselin tüm alanı kaplamasını istedim */
+
+.y-kapak-resim{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* Burada yazının daha dikkat çekmesi için büyük font ve text shadow kullandım */
+
+.y-kapak-yazi{
+position:absolute;
+z-index:10;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+color:white;
+text-align:center;
+width:80%;
+}
+
+.y-kapak-yazi h1{
+font-size:70px;
+margin-bottom:20px;
+text-shadow:0 0 20px rgba(0,0,0,0.7);
+}
+
+.y-kapak-yazi p{
+font-size:25px;
+margin-bottom:30px;
+text-shadow:0 0 10px rgba(0,0,0,0.7);
+}
+/* Hocam burada butonlara hover efekti verdim */
+
+.y-buton{
+background:#FFA500;
+padding:12px 25px;
+color:white;
+text-decoration:none;
+border:none;
+cursor:pointer;
+margin-top:10px;
+display:inline-block;
+}
+
+.y-buton:hover{
+background:#ff6600;
+}
+
+/* Burada ürün kartlarını yan yana dizmek için flex kullandım */
+
+.y-urun-alani{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:50px;
+}
+
+/* Hocam burada ürün kartlarına modern görünüm verdim */
+
+.y-urun-karti{
+background:white;
+padding:20px;
+width:250px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.y-urun-karti img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.y-alt-alan{
+background:#2b2b2b;
+color:white;
+text-align:center;
+padding:30px;
+}
+/* Hocam burada kategori kartlarını grid sistemiyle düzenledim */
+
+.y-kategori-alani{
+padding:60px;
+}
+
+.y-baslik{
+text-align:center;
+font-size:35px;
+margin-bottom:40px;
+color:#ff6600;
+}
+
+.y-kategori-kutulari{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+}
+
+/* Hocam burada ürün kartlarını daha premium göstermek için hover animasyonu kullandım */
+
+.y-kategori-karti{
+background:white;
+padding:20px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+transition:0.4s;
+overflow:hidden;
+}
+
+.y-kategori-karti:hover{
+transform:translateY(-12px) scale(1.03);
+}
+
+/* Burada hover efektiyle kullanıcı etkileşimini artırmak istedim */
+
+.y-kategori-karti:hover{
+transform:translateY(-10px);
+}
+
+.y-kategori-karti img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.y-kampanya-alani{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:60px;
+background:#ffb347;
+margin-top:40px;
+}
+
+.y-kampanya-sol{
+width:50%;
+}
+
+.y-kampanya-sol h2{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.y-kampanya-sag img{
+width:500px;
+border-radius:20px;
+}
+
+.y-avantaj-alani{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:60px;
+}
+
+.y-avantaj-karti{
+background:white;
+padding:30px;
+width:300px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.y-avantaj-karti i{
+font-size:50px;
+color:#ff8800;
+margin-bottom:20px;
+}
+.y-urun-grid{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:60px;
+}
+/* Hocam burada iletişim sayfasını iki sütunlu yapmak için flex kullandım */
+
+.y-iletisim-ust{
+text-align:center;
+padding:60px;
+background:#ffb347;
+color:white;
+}
+
+.y-iletisim-alani{
+display:flex;
+justify-content:space-between;
+gap:40px;
+padding:60px;
+}
+
+.y-iletisim-sol{
+width:40%;
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.y-iletisim-sol p{
+margin-top:20px;
+font-size:18px;
+}
+
+.y-iletisim-sol i{
+color:#ff8800;
+margin-right:10px;
+}
+
+.y-iletisim-sag{
+width:60%;
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Burada form elemanlarını alt alta düzgün sıralamak için flex-direction kullandım */
+
+.y-iletisim-form{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.y-iletisim-form input,
+.y-iletisim-form select,
+.y-iletisim-form textarea{
+padding:15px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+}
+
+.y-iletisim-form textarea{
+height:150px;
+resize:none;
+}
+
+.y-radio-alani{
+display:flex;
+gap:30px;
+}
+
+.y-video-alani{
+padding:60px;
+text-align:center;
+}
+
+.y-video-alani iframe{
+border-radius:20px;
+}
+
+.y-harita-alani{
+padding:60px;
+}
+/* Hocam burada giriş ve kayıt kutularını ortalamak için flex kullandım */
+
+.y-giris-alani{
+display:flex;
+justify-content:center;
+align-items:center;
+height:80vh;
+}
+
+.y-giris-kutusu{
+background:white;
+padding:40px;
+width:400px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.y-giris-kutusu h2{
+margin-bottom:20px;
+color:#ff8800;
+}
+
+.y-giris-kutusu form{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.y-giris-kutusu input{
+padding:15px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+/* Hocam burada admin panelini düzenli göstermek için geniş alan kullandım */
+
+.y-admin-ust{
+text-align:center;
+padding:50px;
+background:#ffb347;
+color:white;
+}
+
+.y-admin-alani{
+padding:60px;
+}
+
+.y-admin-form{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+margin-bottom:50px;
+}
+
+.y-admin-form form{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.y-admin-form input{
+padding:15px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.y-admin-tablo{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Hocam burada silme butonunu kırmızı yaparak dikkat çekmesini istedim */
+
+.y-sil-buton{
+background:#c62828;
+color:white;
+padding:10px 20px;
+text-decoration:none;
+border-radius:8px;
+}
+
+.y-sil-buton:hover{
+background:#8e0000;
+}
+/* Hocam burada tablo satırlarını ayırmak için nth-child kullandım */
+
+.y-fiyat-tablosu{
+width:100%;
+border-collapse:collapse;
+margin-top:30px;
+}
+
+.y-fiyat-tablosu th{
+background:#ff8800;
+color:white;
+padding:15px;
+}
+
+.y-fiyat-tablosu td{
+padding:15px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+.y-fiyat-tablosu tr:nth-child(even){
+background:#fff3e0;
+}
+
+.y-fiyat-tablosu tr:nth-child(odd){
+background:#ffffff;
+}
